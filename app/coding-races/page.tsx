@@ -1,0 +1,8 @@
+export default function Page() {
+  return (
+    <div className="card">
+      <h1 style={{ marginTop: 0 }}>Coding Races</h1>
+      <p>Under Construction 😅👷🏻⛏️</p>
+    </div>
+  )
+}
