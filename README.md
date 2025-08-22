@@ -2,6 +2,7 @@
 
 > Student: **Muqtada Al-Abbooda** · **21611156**
 
+(**This is also like a checklist for me and guide**)
 
 A Next.js App Router project that generates **inline CSS + vanilla JS** HTML for a tabbed interface suitable for Moodle LMS.
 
@@ -12,9 +13,7 @@ npm run dev
 # open http://localhost:3000
 ```
 
-Update your details on **About** → they appear on every page (top-left badge & footer).
-
-## What this implements (mapped to marking guide)
+## What this implements (mapped to marking guide for me)
 
 ### User Interface (4 marks)
 - Navigation bar (top), **Header**, **Footer**, and an **About** page
