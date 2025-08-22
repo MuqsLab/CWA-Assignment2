@@ -2,19 +2,22 @@
 
 > Student: **Muqtada Al-Abbooda** · **21611156**
 
+## Assignment Overview & Git Workflow
 
-A Next.js App Router project that generates **inline CSS + vanilla JS** HTML for a tabbed interface suitable for Moodle LMS.
+This assignment is part of my university coursework where I was required to build a Next.js/TypeScript project and use Git to manage the development process. I worked week by week, creating a new branch for each feature such as the layout, about page, navigation, and tabs. After finishing a feature, I merged it back into the main branch and deleted the feature branch to keep things tidy. I also added milestone tags (`week-1-setup`, `week-2-about`, `week-3-nav`, `week-4-tabs`) to mark my progress. This helped keep the project organised and made it easy to track what I achieved each week. Screenshots of the Git log, branches, and tags are included as 
+evidence of this workflow.
 
-## Quick start
+The homepage generates HTML5 and JavaScript output with inline CSS (no CSS classes). This output can be copied and pasted into a blank file such as `Hello.html` and opened directly in a web browser.
+
+## Quick start/how to open web
 ```bash
 npm install
 npm run dev
 # open http://localhost:3000
 ```
 
-Update your details on **About** → they appear on every page (top-left badge & footer).
 
-## What this implements (mapped to marking guide)
+## What this implements (This is a Marking guide for me)
 
 ### User Interface (4 marks)
 - Navigation bar (top), **Header**, **Footer**, and an **About** page
