@@ -12,10 +12,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>
+      {/* Added data-grammarly to prevent Grammarly or browser extensions from altering DOM */}
+      <body suppressHydrationWarning data-grammarly="false">
         <Header />
         <Breadcrumbs />
-        <main className="container" style={{paddingTop:16}}>
+        <main className="container" style={{ paddingTop: 16 }}>
           {children}
         </main>
         <Footer />
